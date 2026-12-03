@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: {
+    // 90 keeps the floor-plan line drawings crisp; everything else uses the default 75.
+    qualities: [75, 90],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {
